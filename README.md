@@ -1,4 +1,4 @@
-#THUMBSCRAPPER- YouTube Thumbnail Scraper
+# THUMBSCRAPPER- YouTube Thumbnail Scraper
 📸 Collect high-resolution YouTube video thumbnails + metadata for dataset building.
 A Python tool to collect YouTube video thumbnails and metadata for any channel, playlist, or search query using the YouTube Data API.
 
@@ -77,4 +77,4 @@ MIT License
 ## Acknowledgements
 
 - [YouTube Data API](https://developers.google.com/youtube/v3)
-- [tqdm](https://github.com/tqdm/tqdm)# THUMBSCRAPPER
+- [tqdm](https://github.com/tqdm/tqdm)
